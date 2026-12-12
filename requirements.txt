@@ -1,0 +1,19 @@
+# Web UI framework
+streamlit
+
+# Security & password hashing
+argon2-cffi
+
+# Database & ORM (PostgreSQL)
+sqlalchemy
+psycopg2-binary
+python-dotenv
+
+# Data manipulation & numerical computing
+pandas
+numpy
+
+# Data visualization & PDF reporting
+matplotlib
+seaborn
+reportlab

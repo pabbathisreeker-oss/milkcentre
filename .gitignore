@@ -1,0 +1,32 @@
+# Environment variables & backups
+.env
+.env.*
+!.env.example
+*.bak
+*.log
+*.pdf
+backups/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Distribution / build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
